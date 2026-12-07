@@ -84,6 +84,10 @@ Two streams from a real server: the [24/7 server stream](https://youtube.com/liv
 - A security problem: follow the [security policy](https://github.com/GeiserX/Minecraft-Youtube-Follower/blob/main/SECURITY.md), never a public issue.
 - Changing the code, running the tests, rebuilding the images: [Development](development.md).
 
+## Support this project
+
+Hosting offers, CashPilot and direct sponsorship are on the [Support this project](support.md) page.
+
 ## License
 
 Minecraft YouTube Follower is released under the [GPL-3.0-or-later](https://github.com/GeiserX/Minecraft-Youtube-Follower/blob/main/LICENSE) license. It is built on [Mineflayer](https://github.com/PrismarineJS/mineflayer) and [prismarine-viewer](https://github.com/PrismarineJS/prismarine-viewer).
