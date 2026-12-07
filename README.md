@@ -52,7 +52,7 @@ This project is for educational and personal use. Follow Minecraft's Terms of Se
 
 ## Support this project
 
-**Disclosure.** The links below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+**Disclosure.** The links in the list below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
 
 - [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan with code `ZETQINFOOMAB`, for a VPS to run the Minecraft server, the spectator bot and the stream with Docker.
 - [Railway](https://railway.com?referralCode=QfZlHJ): $20 of starter credit when you move to a paid plan, to host the Mumble server with no server to look after.
