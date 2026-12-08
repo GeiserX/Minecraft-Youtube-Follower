@@ -84,9 +84,9 @@ Two streams from a real server: the [24/7 server stream](https://youtube.com/liv
 - A security problem: follow the [security policy](https://github.com/GeiserX/Minecraft-Youtube-Follower/blob/main/SECURITY.md), never a public issue.
 - Changing the code, running the tests, rebuilding the images: [Development](development.md).
 
-## Support this project
+## Useful tools & discounts
 
-Hosting offers, CashPilot and direct sponsorship are on the [Support this project](support.md) page.
+Looking for a VPS for the Minecraft server and the stream, or a managed host for Mumble? See [Tools & Discounts](tools.md).
 
 ## License
 
