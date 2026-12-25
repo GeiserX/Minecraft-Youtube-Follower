@@ -1,3 +1,8 @@
+---
+title: "Operate the stream, read logs, update, and restart"
+description: "Learn how player switching, empty-server pausing, and overlays work on stream, inspect Docker logs, and pull updates or restart containers without losing auth."
+---
+
 # Usage
 
 ## What the stream shows

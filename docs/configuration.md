@@ -1,3 +1,8 @@
+---
+title: "Configure camera, RTMP/HLS stream, overlay, and music"
+description: "Reference for .env variables covering camera distance and modes, YouTube RTMP/HLS and Twitch ingest, Intel VAAPI encoding, overlays, music files, and Mumble."
+---
+
 # Configuration
 
 All configuration is done via environment variables. Copy `.env.example` to `.env` and customize. Both compose files read `.env`.

@@ -1,3 +1,8 @@
+---
+title: "Install with Docker, register Azure OAuth, and sign in"
+description: "Set up Docker Compose, register an Azure app, configure .env, start the bot, streaming, and Mumble containers, sign in once, and op the bot on your server."
+---
+
 # Getting started
 
 ## Requirements

@@ -1,3 +1,8 @@
+---
+title: "Develop locally, run Jest tests, rebuild images, and docs"
+description: "Edit mounted bot and streaming scripts with container restarts, rebuild images for bot-logic.js changes, run Jest tests with canvas headers, and build docs."
+---
+
 # Development
 
 ## Live Code Updates

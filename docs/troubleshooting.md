@@ -1,3 +1,8 @@
+---
+title: "Fix Microsoft auth, camera, black screen, and VAAPI issues"
+description: "Troubleshoot Azure OAuth errors, camera clipping, black stream screens, Intel VAAPI /dev/dri passthrough, bot OP permissions, and Mumble port 64738 issues."
+---
+
 # Troubleshooting
 
 ## Authentication Issues
