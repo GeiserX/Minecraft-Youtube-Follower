@@ -1,4 +1,6 @@
 ---
+title: "Minecraft spectator bot to stream servers to YouTube"
+description: "Docker spectator bot that follows Minecraft Java players in third-person or first-person, adds music and overlays, and streams to YouTube or Twitch."
 hide:
   - navigation
 ---

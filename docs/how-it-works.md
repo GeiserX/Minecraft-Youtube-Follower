@@ -1,3 +1,8 @@
+---
+title: "Architecture of the bot, Puppeteer capture, and FFmpeg"
+description: "See how Mineflayer, prismarine-viewer, Puppeteer on Chromium, FFmpeg encoding, and Mumble work together to follow active players and pause when empty."
+---
+
 # How it works
 
 ## Services

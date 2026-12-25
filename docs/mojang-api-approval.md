@@ -1,3 +1,8 @@
+---
+title: "Request Mojang API approval for an Azure app registration"
+description: "Understand why new Azure app registrations fail with Invalid app registration and how to request Mojang Java Edition API approval for your bot's client ID."
+---
+
 # Mojang API approval
 
 ## Why the bot cannot join

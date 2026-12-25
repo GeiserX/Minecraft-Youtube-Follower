@@ -1,3 +1,8 @@
+---
+title: "VPS, Unraid, and Mumble hosting discounts for streaming"
+description: "Hosting for a Minecraft server, the spectator bot and Mumble: Hostinger VPS, Railway or Unraid. Also lists companion projects and ways to support the bot."
+---
+
 # Useful tools & discounts
 
 If you want to host the stream setup yourself, these pair well with it:

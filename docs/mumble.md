@@ -1,3 +1,8 @@
+---
+title: "Deploy the standalone Mumble voice server on Unraid"
+description: "Run mumble-server on Unraid via Community Applications, docker run, or standalone Docker Compose on TCP/UDP port 64738 for player voice chat outside the stream."
+---
+
 # Mumble deployment (Unraid)
 
 For Unraid users who want to run Mumble separately:
