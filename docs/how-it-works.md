@@ -18,7 +18,7 @@ description: "See how Mineflayer, prismarine-viewer, Puppeteer on Chromium, FFmp
 3. Bot detects active players from tab-list
 4. Camera positions behind player, looking at their face
 5. Spectator view rendered via prismarine-viewer web interface
-6. Puppeteer captures the viewer in headless Chrome
+6. Puppeteer opens the viewer in non-headless Chromium on a virtual Xvfb display so FFmpeg can capture it
 7. FFmpeg encodes (with hardware acceleration if available) and streams
 8. Player name overlay added to stream
 9. When nobody is online, the bot marks the stream paused and the streaming service stops FFmpeg; it starts again when a player joins

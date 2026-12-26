@@ -41,7 +41,7 @@ Mojang approves every new third-party app by hand before it can sign in to Minec
 cp .env.example .env
 ```
 
-Fill in at least `MINECRAFT_USERNAME`, `SERVER_HOST`, `SERVER_PORT`, `AZURE_CLIENT_ID` and your stream key. Every other variable, and the showcase locations the bot tours when nobody is online, is on [Configuration](configuration.md).
+Fill in at least `MINECRAFT_USERNAME`, `SERVER_HOST`, `SERVER_PORT`, `AZURE_CLIENT_ID` and your stream key. Every other variable, and how the stream pauses when nobody is online, is on [Configuration](configuration.md).
 
 To get a stream key:
 
