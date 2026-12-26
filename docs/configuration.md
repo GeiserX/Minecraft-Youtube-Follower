@@ -30,7 +30,7 @@ All configuration is done via environment variables. Copy `.env.example` to `.en
 | `SWITCH_INTERVAL_MS` | `30000` | How long to follow each player before switching (ms) |
 | `SHOWCASE_DURATION_MS` | `10000` | Read but has no effect since v0.5.4; see [When the server is empty](#when-the-server-is-empty) |
 
-Both compose files read these from `.env` and fall back to the defaults above when a variable is unset.
+Both compose files read these from `.env` and fall back to the defaults above when a variable is unset, except where a compose file overrides the fallback (noted below).
 
 **CAMERA_DISTANCE vs VIEWER_VIEW_DISTANCE:**
 - `CAMERA_DISTANCE` = How many blocks behind the player the camera is positioned
@@ -66,10 +66,10 @@ Both compose files read these from `.env` and fall back to the defaults above wh
 | Variable | Default | Description |
 |----------|---------|-------------|
 | `ENABLE_OVERLAY` | `true` | Show player name overlay (e.g., "Now following: PlayerName") |
-| `OVERLAY_FONT_SIZE` | `28` | Overlay font size (pixels) - doubled internally for visibility |
+| `OVERLAY_FONT_SIZE` | `28` (`24` in `docker-compose.yml`) | Overlay font size (pixels) - doubled internally for visibility |
 | `OVERLAY_POSITION` | `top-left` | Position: `top-left`, `top-right`, `bottom-left`, `bottom-right` |
 | `ENABLE_MUSIC` | `true` | Play background music |
-| `MUSIC_VOLUME` | `0.15` | Music volume (0.0-1.0) - keep low if using voice chat |
+| `MUSIC_VOLUME` | `0.3` (`0.15` in `docker-compose.prod.yml`) | Music volume (0.0-1.0) - keep low if using voice chat |
 
 ## Performance Settings
 
